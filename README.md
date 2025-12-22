@@ -7,7 +7,7 @@
 
 - atualmente estou trabalhando nesse projeto: [precificacao](https://caiobpq.github.io/precificacao/)
 
-- atualmente estou estudando **Java começando, python ja sei o mais avançado**
+- atualmente estou estudando **Java, python, banco de dados**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
