@@ -1,5 +1,5 @@
 <h1 align="center">Olá, Eu sou o Caio Queiroz</h1>
-<h3 align="center">Estou no segundo período da faculdade, estou cursando Sistemas da informação na FAESA, aqui posto meus projetos pessoais e de faculdade</h3>
+<h3 align="center">Estou no quarto período da faculdade, estou cursando Sistemas da informação na FAESA, aqui posto meus projetos pessoais e de faculdade</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=caiobpq&label=Profile%20views&color=0e75b6&style=flat" alt="caiobpq" /> </p>
 
