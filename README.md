@@ -6,12 +6,13 @@
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=caiobpq" alt="caiobpq" /></a> </p>
 
 - atualmente estou trabalhando nesse projeto: Marketplace 
-Gerenciamento de Estoque
-(https://github.com/CaioBPQ/marketplace
+Gerenciamento de Estoque:
 
-https://github.com/CaioBPQ/marketplace/)
+https://github.com/CaioBPQ/marketplace
 
-- atualmente estou estudando **Java, python, banco de dados**
+https://github.com/CaioBPQ/marketplace/
+
+- atualmente estou estudando **"inteligência artificial, automação, banco de dados e cybersecurity"**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
