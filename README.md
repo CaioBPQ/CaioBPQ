@@ -5,7 +5,9 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=caiobpq" alt="caiobpq" /></a> </p>
 
-- atualmente estou trabalhando nesse projeto: [precificacao](https://caiobpq.github.io/precificacao/)
+- atualmente estou trabalhando nesse projeto: [marketplace e gerenciamento de estoque](https://github.com/CaioBPQ/marketplace
+
+https://github.com/CaioBPQ/marketplace/)
 
 - atualmente estou estudando **Java, python, banco de dados**
 
